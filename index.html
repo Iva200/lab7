@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Plantify Garden — Flexbox</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://googleapis.com" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page-wrapper">
+    
+    <header class="site-header">
+      <nav class="main-nav" aria-label="Основная навигация">
+        <ul>
+          <li><a href="#">Магазин</a></li>
+          <li><a href="#">Удобрение</a></li>
+          <li><a href="#">Контакты</a></li>
+        </ul>
+      </nav>
+
+      <a href="#" class="logo">
+        <img src="img/logo.png" alt="Plantify Garden">
+      </a>
+
+      <div class="header-actions">
+        <button type="button" aria-label="Поиск">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="11" cy="11" r="7"/>
+            <line x1="20" y1="20" x2="16.2" y2="16.2"/>
+          </svg>
+        </button>
+        <button type="button" aria-label="Профиль">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="8" r="4"/>
+            <path d="M5 20c0-3.8 3.1-6 7-6s7 2.2 7 6"/>
+          </svg>
+        </button>
+        <button type="button" aria-label="Корзина">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="9" cy="20" r="1.5"/>
+            <circle cx="18" cy="20" r="1.5"/>
+            <path d="M3 4h2l2.4 11.2a1 1 0 0 0 1 .8h9.8a1 1 0 0 0 1-.8L21 7H6"/>
+          </svg>
+        </button>
+      </div>
+
+     
+      <button type="button" class="menu" aria-label=" меню">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </header>
+
+    <main class="hero-section">
+      <section class="hero-intro">
+        <h1>
+        Счастье расцветает изнутри
+        </h1>
+        <p>У нас вы найдёте любой букет, который понравится вашим близким и друзьям</p>
+        <a href="#" class="btn-primary">Покупай сейчас</a>
+      </section>
+
+      <section class="promo-flex" aria-label="Подборки растений">
+        <div class="promo-col-left">
+          <article class="card">
+            <span class="badge">Новый</span>
+            <img src="img/cvetok.png" alt="Комнатное растение в белом горшке">
+          </article>
+
+          <article class="card">
+            <span class="badge">Популярные</span>
+            <img src="img/kaktus.png" alt="Цветущий кактус в чашке">
+          </article>
+        </div>
+
+        <article class="card card-featured">
+          <span class="badge">Рекомендуемые</span>
+          <img src="img/buket.png" alt="Букет цветов в вазе">
+          <div class="featured-overlay">
+            <h2>Цветок антуриума</h2>
+            <a href="#" class="btn-secondary">Подробнее</a>
+          </div>
+        </article>
+      </section>
+    </main>
+
+  </div>
+</body>
+</html>
